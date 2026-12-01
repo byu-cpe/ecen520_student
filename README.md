@@ -59,9 +59,9 @@ This repository contains the lecture schedule (including links to lecture summar
 |    | 11/25/2026 | No Class - Thanksgiving Break |
 |    | 11/27/2026 | No Class - Thanksgiving Break |
 | 14 | 11/30/2026 | [DDR](./lectures/ddr.md) | <!-- pptx=ddr.pptx -->
-|    | 12/2/2026  | IO Resources (continued) |
-|    | 12/4/2026  | VHDL #1 |
-| 15 | 12/7/2026  | VHDL #2 |
+|    | 12/2/2026  | VHDL | <!-- pptx=vhdl.pptx -->
+|    | 12/4/2026  | VHDL 2 | <!-- pptx=vhdl2.pptx -->
+| 15 | 12/7/2026  | Alternative HDLs |
 |    | 12/9/2026  | Trends in HDL design, Review for Exam (last day of class) |
 | **Week 16**|  |
 | 16 | 12/16/2026 | Final Exam in class (Wed, 11:00 AM - 2:00 PM) |
@@ -115,7 +115,8 @@ Assignments are due at midnight the day they are listed in the table below (unle
 | 9 | 11/5/2026 | [MMCM Clocking](./mmcm/mmcm.md) | `mmcm` |
 | 10 | 11/16/2026<sup>1</sup> | [AXI](./axi/axi.md) | `axi` |
 | 11 | 11/24/2026<sup>1</sup> | [MicroBlaze](./microblaze/microblaze.md) | `microblaze` |
-| 12 | | [DDR](./ddr/ddr.md) | `ddr` |
+| 12 | 12/7/2026 (10:50 am) | [DDR](./ddr/ddr.md) | `ddr` |
+| 13 | 12/10/2026 (midnight) | Personal Project | `project` |
 
 <sup>1</sup>These due dates are not at the conventional Thursday time.
 
