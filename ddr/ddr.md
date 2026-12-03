@@ -110,6 +110,12 @@ A top-level testbench has been created for you named `ddr_top_tb.sv`.
 This testbench instances your design and the DDR memory model much like what was done with the ddr example design.
 You will need to create a simulation script similar to the [example_nexys4_top_sim.do](./ip/example_nexys4_top_sim.do) script to simulate your design in Modelsim.
 You can copy this script and make the various changes needed to simulate your top-level design.
+Note that you will need to modify the location of the `wiredly.v` file in the script.
+In addition, you will need to have the example_design available to access the `wiredly.v` file.
+
+`vlog ./ip/example_design/mig_7series_0_ex/imports/wiredly.v
+`
+
 Simulate your design in the GUI to make sure that it properly writes characters received from the testbench and then reads them and retransmits them when BTNC is pressed.
 
 Create a makefile rule `sim_ddr_uart_top` that performs this simulation without the GUI and generates a log file named `sim_ddr_uart_top.log`.
