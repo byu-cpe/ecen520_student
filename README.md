@@ -59,9 +59,9 @@ This repository contains the lecture schedule (including links to lecture summar
 |    | 11/25/2026 | No Class - Thanksgiving Break |
 |    | 11/27/2026 | No Class - Thanksgiving Break |
 | 14 | 11/30/2026 | [DDR](./lectures/ddr.md) | <!-- pptx=ddr.pptx -->
-|    | 12/2/2026  | VHDL | <!-- pptx=vhdl.pptx -->
-|    | 12/4/2026  | VHDL 2 | <!-- pptx=vhdl2.pptx -->
-| 15 | 12/7/2026  | Alternative HDLs |
+|    | 12/2/2026  | [VHDL](./lectures/vhdl1.md) | <!-- pptx=vhdl.pptx -->
+|    | 12/4/2026  | [VHDL 2](./lectures/vhdl2.md) | <!-- pptx=vhdl2.pptx -->
+| 15 | 12/7/2026  | [Alternative HDLs](./lectures/alt_hdl.md) |
 |    | 12/9/2026  | Trends in HDL design, Review for Exam (last day of class) |
 | **Week 16**|  |
 | 16 | 12/16/2026 | Final Exam in class (Wed, 11:00 AM - 2:00 PM) |
