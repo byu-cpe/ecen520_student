@@ -1,16 +1,27 @@
 
 # Personal Project
 
+
 In this assignment you are to create your own personal project that demonstrates the integration of the DDR.
 The intent of this assignment is for you to be creative and demonstrate your ability to integrate existing HDL cores.
-The only requirements you for this assignment are:
-* You must use the DDR controller in your design
-* You must include at least two of the modules you created in this class (VGA, UART, SPI, BRAM, etc.)
-* You must use at least one module that you get form somewhere else (e.g. [opencores](https://opencores.org/), [fpga4fun](http://www.fpga4fun.com/), etc.)
+Further, you are required to use AI tools in anyway possible to help with your design.
+The minimum requirements you for this assignment are:
+* You must include at least one of the modules you created in this class (UART, SPI, BRAM, etc.)
+* You must use at least one module that you get form somewhere else (e.g. AMD cores, [opencores](https://opencores.org/), [fpga4fun](http://www.fpga4fun.com/), etc.)
+* You must use AI in some way to help create a more complex design.
+
+## AI Design
+
+You are required to use AI tools in some way to help with your design.
+There are no limits in how you use AI tools but you are required to describe in detail how you used them.
+Feel free to explore various ways of using AI tools in the FPGA design process.
+You may go so far as have AI generate the entire design from scratch or you may simply use AI for parts of it or to provide feedback or help with debugging.
+AI may be used to explore interesting ideas and generate design options.
+Note that you are responsible for the final design and its correctness so anything you create with AI must be validated and checked.
 
 ## Project Ideas
 
-The hardest part of this assignment is coming up with a project idea that is reasonable to complete in the limited time given to you. 
+Create some project that is interesting to you and fits the requirements.
 The intent is not to make this too time consuming but rather to make it fun and a good way to demonstrate your skills.
 Feel free to contact me if you have any questions about the difficulty and feasibility of your project idea.
 Here are a few project ideas that you might consider (it is fine if more than one student does any of these):
@@ -18,12 +29,12 @@ Here are a few project ideas that you might consider (it is fine if more than on
 * Accelerometer logger: Use the accelerometer and log the accelerometer data into the DRAM. Transfer the data over the UART and save to a file (you can transmit binary data rather than ascii). 
 * Display controller: Use the DDR to hold the contents of an image. Synchronize the access of data from the DDR and display the image on the VGA display. You will need a way to load the image data into the DDR
 * Play sounds or record sound: there is hardware on the board to support recording and playback of sound. Consider using the OOB design described below to find cores for playing or recording sound.
+* Interface with a PMOD or external circuit.
 
 The sources for the default design that is configured on your board can be found at the digilent github for the [Nexys4 DDR board](https://github.com/Digilent/Nexys-4-DDR-OOB).
 Consider browsing through this design to find interesting cores or ideas you may integrate. 
 You are free to use anything in this repository.
 You may want to browse through their [repositories](https://github.com/orgs/Digilent/repositories?type=all) to find other design examples or cores.
-
 
 ## Project Simulation
 
@@ -36,6 +47,11 @@ Create a synthesis script that will synthesis your design and generate a bitfile
 Create a makefile rule `gen_bit` that performs this task.
 Make sure your bitstream operates correctly on the board.
 
+Note that your makefile must be able to make the design from scratch.
+If your design requires any external dependencies, make sure they are included in your repository and makefile.
+Make sure any required IP is downloaded, built, etc. as part of this makefile.
+If your design does not build on its own you will not receive credit for the assignment.
+
 ## Submission
 
 The following assignment specific items should be included in your repository:
@@ -43,16 +59,12 @@ The following assignment specific items should be included in your repository:
 1. Required Makefile rules:
   * `sim_top`
   * `gen_bit`
-2. You need to have at least 4 "Error" commits in your repository
-3. Assignment specific Questions:
-  * **Project Summary**: Provide a brief paragraph summary of what your project does and how it operates on the board. If the design requires any external files or software, describe it (i.e., if you have a simple python script that interacts with your design include it in your repository and explain how it works).
-  * **3rd Party Module**: Describe where you obtained your external core. Provide a link to the resources of this core.
-  * **Improvements**: Describe a few improvements you could make to the design should you have more time.
-  * **File List**: List all the system verilog files you created to build your design. Clearly indicate which one is the top design.
+2. Complete the [report.md](./report.md) file and answer all the questions
+
 
 <!--
 - Be more specific on the file names. 
-- REquire them to be very specific about how to run the design (buttons, baud rate, etc.) Many students didn't cinldue this information.
+- Require them to be very specific about how to run the design (buttons, baud rate, etc.) Many students didn't cinldue this information.
 - Require some minimum complexity of IP (the tri-color LED core isn't really enough)
 - Require them to put their non-ip file in the top level (not a sub directory) to simplify grading.
 - Students struggled to find an IP. Need to find some good IP ideas to make it easier.
