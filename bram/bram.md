@@ -151,9 +151,13 @@ If you made any changes to your modules to resolve synthesis errors, rerun the t
 2. Complete and commit the [report.md](report.md) file for this assignment. The assignment specific questions in the report ask you to:
     * Fill in a resource utilization table for each design (FIFO and ROM) from its synthesis log.
     * Open `synth_bram_rom.dcp` in Vivado, find the ROM's BRAM in the schematic, and copy its `INIT_00` property from the "Cell Properties" window. This shows how the fight song contents were loaded into the BRAM.
-
+6,
 
 <!--
+6, 6, 5,12,8,7,6,9,9,8,4,9,4
+- Instructions for modelsim.ini are unclear.
+- Linking the Xilinx Verilog example of the RAMB36E1 primitive would be a nice addition.
+- I don't feel like the instructions for this lab were complete. Many students were apparently unable to figure out how to link the unisim library. We had to copy the contents of /tools/unisim/unisim.ini into our local repo before it would work. That was not described in the instructions.
 - Easy lab. COuld be combined with download if the instantiation insturciotns are provided (a waste of time to look it up)
 - Add a little more help on how to use the bram primitives and where in the docs to look.
   Add an instruction in GitHub to add the modelsim.ini to the bram directory, and to run vsim from the terminal as <vsim -L unisim &>.

@@ -39,6 +39,9 @@ Name your C code `custom.c` and create a makefile rule `build_custom_vitis` that
     * **Block diagram screenshot.** Open your `mb_uart` block diagram, click "Regenerate Layout" so the diagram is readable, zoom to fit the whole diagram, and save a screenshot named `mb_uart_bd.png` in your assignment directory. Commit this file.
 
 <!-- Future
+- 6,
+  * Suggestion 1: When doing mb_uart_bd, the instructions are for using the GUI when it would be faster to use a tcl script, which is already explained in the first tutorial. Since the intructions are for the GUI, it's a little confusing to translate block diagram wrapper and implementation steps to tcl.
+  * Suggestion 2: Same thing for doing vitis gui for mb_uart. I skipped the whole GUI part and just copied the python file, renaming references to the demo.
 - I don't have a good way of grading this. I need to figure out how to create a bitfile that has the elf integrated into it. This bitfile should bre required.
 - Ask for resource utiliztion in report.
 - Make the report more interesting and involved

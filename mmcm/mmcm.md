@@ -439,6 +439,9 @@ In these exercises, the *error ratio* is the number of errors divided by the num
 
 
 <!--
+11,12,10,20,12,12,16,13,15,10,14,10,6,
+- Metastabilty assignment took a long time (extra assignment?)
+- Struggle finding mulitples/divisors
 - Need to figure out how to maek the simulation libraries more platform independent (currenlty the siulation libraries for modelsim are hard coded fof the digital lab)
 - The build makefiles had hard coded paths for the glbl.v file. Need to modify the instructions so that the make will work on any computer (have them copy it to their repo?)
 - Have them figure out the TCL commands for printing the simulation files to an image

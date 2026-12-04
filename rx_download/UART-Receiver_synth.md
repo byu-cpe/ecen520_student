@@ -188,10 +188,14 @@ The following assignment specific items should be included in your repository:
 3. Tag your repo 'rx_download'
 4. Complete the assignment specific questions in your report
 
-<!-- 2. You need to have at least 5 "Error" commits in your repository -->
 
 <!--
+Time: 9, 9, 4.5, 17, 15, 6, 13, 9, 10, 6, 5, 10, 6, 4.5, 
+
 Notes:
+- Struggled with test bench writing. Extra helps?
+- Need to clean up the seven segment check module (confusing on when it prints.-)
+- _make implement..._ is asked to generate a file that ends in _...synth.dcp_. It should end in _...implement.dcp_.
 -- Any _new_ coding standards to add? It would be nice to add something for this assignment
   ? Experiment with different encoding styles?
 - Future:

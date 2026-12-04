@@ -119,6 +119,8 @@ Here are some ideas for verifying your design is working:
 2. Complete and commit the [report.md](report.md) file for this assignment.
 
 <!--
+8,10,6,8,11,6,17,7,7,5,13,10,4
+
 - A short rom for testing transmit could be helpful, since the fight song took a long time to transmit in the simulation.
 - I think it would've been much easier to implement some parts of this lab (or help in writing testbenches) if there were more status signals coming up out of the top module. For example, 'rom_end' would be useful. These signals can also just be tied to LEDs.
 - Writing the testbench is a good excersize, but it would help to have some sort of working testbench available to help us debug our design before writing our own testbench.

@@ -372,6 +372,9 @@ Review the synthesis report to identify any potential problems.
 You must follow the [Level 3](../resources/coding_standard.md#level-3) coding standards for your SystemVerilog files.
 
 <!--
+14,11,8,15,11,10,6,26,9,10,7,7,8,5
+- Much longer assignment than others
+- It would be nice if there was some explanation of the warnings and possibly some better documentation (or linked documentation) for the AXI4LITE_READ_BURST and the AXI4LITE_WRITE_BURST functions. Also some explanation about what to do to avoid unconnected signal warnings on the unused signals like protected and stuff. 
 - A diagram or something to refer to in the instructions. The one in class helped to grasp it better.  (the diagram could show the axi bus interface, the FIOs and the Rx/RX like I did in class.)
 - Make the report more interesting and involved
 - Clarify the process for simulating

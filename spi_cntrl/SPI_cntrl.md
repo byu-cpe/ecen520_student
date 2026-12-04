@@ -343,6 +343,10 @@ Make sure all synthesis warnings and errors are resolved before submitting your 
 3. Complete the `report.md` file with the required information
 
 <!--
+12, 6.5, 4.5, 12, 13, 4, 10, 9, 5, 6, 6, 6, 6, 3
+
+- Students struggled with the meaily outputs of this ASMD. Maybe some instructions on this
+- A lot of students had problems where the localparam overflowed. Need to give a warning about this.
 - I think a text description of an SPI transaction would've been helpful. The explanations for each of the signals was very brief and didn't provide much information on what the signal was supposed to do. Because of my lack of exposure to protocols like this, it made it hard to know what data was being loaded when load was asserted, for example. Have a resource of what was supposed to happen in the system would've been helpful, since all I had to go off of was code that I wrote.
 - Come up with some "discussion" or exploration exercise as part of the readme.md
 - It is hard to follow their testbenches. Need to provide more constraints so that I can follow and see that what was recieved is what was sent (prehaps have them provide such a statement in the testbench output)
