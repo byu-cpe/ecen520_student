@@ -2,7 +2,7 @@
 # Personal Project
 
 
-In this assignment you are to create your own personal project that demonstrates the integration of the DDR.
+In this assignment you are to create your own personal project that demonstrates the integration of external IP.
 The intent of this assignment is for you to be creative and demonstrate your ability to integrate existing HDL cores.
 Further, you are required to use AI tools in anyway possible to help with your design.
 The minimum requirements you for this assignment are:
@@ -58,11 +58,13 @@ The following assignment specific items should be included in your repository:
 
 1. Required Makefile rules:
   * `sim_top`
-  * `gen_bit`
+  * `gen_bit` that generates a bitfile named `project.bit`
 2. Complete the [report.md](./report.md) file and answer all the questions
 
 
 <!--
+Future: make them generate a bitfile with a specific name
+
 - Be more specific on the file names. 
 - Require them to be very specific about how to run the design (buttons, baud rate, etc.) Many students didn't cinldue this information.
 - Require some minimum complexity of IP (the tri-color LED core isn't really enough)
