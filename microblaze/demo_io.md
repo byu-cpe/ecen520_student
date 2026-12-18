@@ -190,7 +190,7 @@ You will run a program template and not do any code editing for this particular 
       # End add
       ```
 
-    * Save a copy of your modified `CMakeLists.txt` file in your assignment directory (i.e., something like CMakeLists.txt.demo_io). You will need to save this file and copy it over to the Vitis project as part of your automated project building step described below.
+    * Save a copy of your modified `CMakeLists.txt` file in your assignment directory (i.e., something like `CMakeLists.txt.demo_io`). You will need to save this file and copy it over to the Vitis project as part of your automated project building step described below.
     * Build the application project
         * Click on the 'demo_io' component to make it active and click on the hammer in the bottom pane to build the application
         * The build window will show the compile process. Note if there are any errors.
