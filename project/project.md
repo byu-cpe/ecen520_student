@@ -63,7 +63,14 @@ The following assignment specific items should be included in your repository:
 
 
 <!--
-Future: make them generate a bitfile with a specific name
+Time: 2.5, 7, 4, 2, 1, 8, 8.25, 1.75, 3, 6, 3, 20, 2, 4.5
+Future: 
+ - Require them to name their top-level design a certain way (for grading)
+   - Within the project report, have them list the other files that were geenrated as part of the design
+ - Require them to keep track of their prompts and the responses from AI. This will help them to understand how they used AI and how it helped them.
+ - Require them to review the code and comment on the code that was generated
+ - Require them to discuss what they thought of the code and the design process
+- Add questions on number of synthesis steps, downloads, etc.
 
 - Be more specific on the file names. 
 - Require them to be very specific about how to run the design (buttons, baud rate, etc.) Many students didn't cinldue this information.
