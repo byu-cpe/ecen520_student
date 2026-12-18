@@ -116,7 +116,7 @@ Assignments are due at midnight the day they are listed in the table below (unle
 | 10 | 11/16/2026<sup>1</sup> | [AXI](./axi/axi.md) | `axi` |
 | 11 | 11/24/2026<sup>1</sup> | [MicroBlaze](./microblaze/microblaze.md) | `microblaze` |
 | 12 | 12/7/2026 (10:50 am) | [DDR](./ddr/ddr.md) | `ddr` |
-| 13 | 12/10/2026 (midnight) | Personal Project | `project` |
+| 13 | 12/10/2026 (midnight) | [Personal Project](./project/project.md) | `project` |
 
 <sup>1</sup>These due dates are not at the conventional Thursday time.
 
